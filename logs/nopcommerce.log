@@ -1,0 +1,43 @@
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_valid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_valid_admin_login
+ERROR:root:************Error**********
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_valid_admin_login
+ERROR:root:************Error**********
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_valid_admin_login
+INFO:root:Execution started test_title_verification
+ERROR:root:************Error**********
+INFO:root:Execution started test_valid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_valid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_valid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_valid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_valid_admin_login_data_driven started
+INFO:root:Execution started test_valid_admin_login_data_driven started
+INFO:root:Execution started test_valid_admin_login_data_driven started
+INFO:root:Execution started test_valid_admin_login_data_driven started
+INFO:root:Execution started test_valid_admin_login_data_driven started
+INFO:root:Test admin data driven is passed
+INFO:root:Execution started test_valid_admin_login_data_driven started
+INFO:root:Test admin data driven is passed
+INFO:root:Execution started test_title_verification
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
+INFO:root:Execution started test_invalid_admin_login
